@@ -1,0 +1,80 @@
+Gérer les chéquiers-1
+Participant
+Chef d'agence
+chargé de clientèle
+Client
+Début
+Fin
+01. Recevoir la demande
+de chéquier du client
+demande de
+chèquiers au
+niveau de
+l'agence
+02. Saisir la demande
+de chéquier
+05. Valider la demande
+de chéquier
+interdit de
+chéquier ?
+06. Rejeter la
+demande
+Imprimeur
+11. Livrer le
+chèquier au client
+chéquier
+Fin
+Système utilisé
+T24
+Système utilisé
+T24
+Système utilisé
+T24
+09. Accuser la réception
+des chéquiers
+Système utilisé
+T24
+Système utilisé
+T24
+Interdit de
+chéquier ?-1
+Premier
+chèquier ?-1
+non
+interdit de chèquier
+?-2
+03. Annuler la
+demande de
+chéquier
+oui
+04. Confirmer
+la saisie
+non
+Système utilisé
+T24
+Fin
+07. Valider la
+demande
+oui
+oui
+Système utilisé
+T24
+10. Annuler la
+livraison du
+chèquier
+non
+oui
+Fin
+Système utilisé
+T24
+Attente des
+nouveaux chèquiers
+Réception des
+nouveaux chèquiers
+Nouveaux
+chèquiers
+Demande de chèquier
+via l'omnicanal
+Système utilisé
+T24
+non
